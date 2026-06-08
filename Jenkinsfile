@@ -1,6 +1,7 @@
-pipeline{
+pipeline {
     agent any
-      stages {
+
+    stages {
         stage('Checkout') {
             steps {
                 echo 'Code checked out successfully'
@@ -38,4 +39,3 @@ pipeline{
         }
     }
 }
-EOF
